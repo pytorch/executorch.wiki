@@ -6,7 +6,8 @@ AWS Device Farm is the AWS cloud service we are using to provide Android and iOS
 
 At the moment, ExecuTorch is maintaining two device pools:
 
-1. Android S2x with ARN `arn:aws:devicefarm:us-west-2:308535385114:devicepool:02a2cf0f-6d9b-45ee-ba1a-a086587469e6/e59f866a-30aa-4aa1-87b7-4510e5820dfa`.  It includes Samsung Android S22, S23, and S24 devices with different Android OS version (12, 13, 14).
+1. Android S22 with ARN `arn:aws:devicefarm:us-west-2:308535385114:devicepool:02a2cf0f-6d9b-45ee-ba1a-a086587469e6/e59f866a-30aa-4aa1-87b7-4510e5820dfa`, which includes only Samsung S22 with different Android OS version (12, 13)
+2. Android S2x with ARN `arn:aws:devicefarm:us-west-2:308535385114:devicepool:02a2cf0f-6d9b-45ee-ba1a-a086587469e6/98f8788c-2e25-4a3c-8bb2-0d1e8897c0db`.  It includes Samsung Android S22, S23, and S24 devices with different Android OS version (12, 13, 14).
 2. iOS 15 with ARN `arn:aws:devicefarm:us-west-2:308535385114:devicepool:02a2cf0f-6d9b-45ee-ba1a-a086587469e6/3b5acd2e-92e2-4778-b651-7726bafe129d`.  It includes iPhone 15, 15 Plus, 15 Pro, and 15 Pro Max.
 
 The pool's ARN is then used in the benchmark job to decides which devices to use there, i.e. https://github.com/pytorch/executorch/blob/main/.github/workflows/android.yml
